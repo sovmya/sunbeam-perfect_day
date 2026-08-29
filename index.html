@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Perfect Day ✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>🌈 Build Your Perfect Day</h1>
+      <p>Pick one option for each part of the day, then reveal your result!</p>
+    </header>
+
+    <section class="category">
+      <h2>☀️ Morning</h2>
+      <div class="options">
+        <label class="card">
+          <input type="radio" name="morning" value="sleeping in until noon" />
+          <span>Sleep in</span>
+        </label>
+        <label class="card">
+          <input type="radio" name="morning" value="a solid gym session" />
+          <span>Gym</span>
+        </label>
+        <label class="card">
+          <input type="radio" name="morning" value="a tasty breakfast" />
+          <span>Tasty Breakfast</span>
+        </label>
+        <label class="card">
+          <input type="radio" name="morning" value="a calm coffee & journal session" />
+          <span>Coffee & journal</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="category">
+      <h2>🌤️ Afternoon</h2>
+      <div class="options">
+        <label class="card">
+          <input type="radio" name="afternoon" value="brunch with friends" />
+          <span>Brunch with Friends</span>
+        </label>
+        <label class="card">
+          <input type="radio" name="afternoon" value="reading in a cozy corner" />
+          <span>Reading</span>
+        </label>
+        <label class="card">
+          <input type="radio" name="afternoon" value="a picnic in the park" />
+          <span>Picnic</span>
+        </label>
+        <label class="card">
+          <input type="radio" name="afternoon" value="shopping with no budget worries" />
+          <span>Shopping</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="category">
+      <h2>🌙 Evening</h2>
+      <div class="options">
+        <label class="card">
+          <input type="radio" name="evening" value="a movie night with snacks" />
+          <span>Movie night</span>
+        </label>
+        <label class="card">
+          <input type="radio" name="evening" value="a night out with your favorite people" />
+          <span>Night out</span>
+        </label>
+        <label class="card">
+          <input type="radio" name="evening" value="stargazing" />
+          <span>Stargazing</span>
+        </label>
+        <label class="card">
+          <input type="radio" name="evening" value="a focused coding session" />
+          <span>Coding</span>
+        </label>
+      </div>
+    </section>
+
+    <button id="revealBtn">✨ Reveal My Perfect Day ✨</button>
+
+    <section id="result" class="result hidden">
+      <h2>Your Perfect Day 💫</h2>
+      <p id="resultText"></p>
+
+      <div class="meter-label">Happiness Meter</div>
+      <div class="meter">
+        <div id="meterFill" class="meter-fill"></div>
+      </div>
+
+      <button id="resetBtn">Start Over</button>
+    </section>
+
+    <div id="confettiLayer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
